@@ -121,7 +121,7 @@ AWS services used in this project:
 
 ## GitHub Repository
 
-[View WASO Strategy Project Source Code](https://github.com/vhanajekar-tech/DevOps-Major-project-)
+[View WASO Strategy Project Source Code](https://github.com/vhanajekedar-tech/End-to-End-Website-Deployment-on-AWS-EKS)
 
 ## Learning Outcomes
 
