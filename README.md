@@ -1,4 +1,4 @@
-# WASO Strategy – Automated Website Deployment Using DevOps
+# End-to-End Website Deployment on AWS EKS
 
 ## 📸 Project Screenshots
 
